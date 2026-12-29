@@ -15,6 +15,11 @@ public final class SplashOverlayMixin {
         int width = context.getScaledWindowWidth();
         int height = context.getScaledWindowHeight();
         int pulse = (int) (0xA0 + Math.sin(System.currentTimeMillis() * 0.004) * 0x30);
+        int bar = (int) (Math.sin(System.currentTimeMillis() * 0.006) * 28.0 + 36.0);
+        int left = width / 2 - 90;
+        int top = height / 2 + 18;
+        context.fill(left, top, left + 180, top + 3, 0x55301855);
+        context.fill(left, top, left + bar * 5, top + 3, 0xFFD06BFF);
         context.drawCenteredTextWithShadow(MinecraftClient.getInstance().textRenderer,
                 Text.literal("FOULS"), width / 2, height / 2 - 28, (pulse << 24) | 0xC77DFF);
         context.drawCenteredTextWithShadow(MinecraftClient.getInstance().textRenderer,
