@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.dllq.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SplashOverlayMixin"],
+  "injectors": {"defaultRequire": 1}
+}

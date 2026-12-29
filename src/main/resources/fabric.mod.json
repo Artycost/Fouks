@@ -21,7 +21,11 @@
     ]
   },
   "mixins": [
-    "fouls.mixins.json"
+    "fouls.mixins.json",
+    {
+      "config": "fouls.client.mixins.json",
+      "environment": "client"
+    }
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",
