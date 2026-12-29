@@ -6,5 +6,6 @@ public class FoulsClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        SkyRenderer.register();
     }
 }
