@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "fouls",
+  "version": "${version}",
+  "name": "Fouls",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/fouls/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "ru.dllq.client.foulsDataGenerator"
+    ],
+    "client": [
+      "ru.dllq.client.foulsClient"
+    ],
+    "main": [
+      "ru.dllq.fouls"
+    ]
+  },
+  "mixins": [
+    "fouls.mixins.json",
+    {
+      "config": "fouls.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
