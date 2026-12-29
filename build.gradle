@@ -11,12 +11,9 @@ base {
 }
 
 loom {
-    splitEnvironmentSourceSets()
-
     mods {
         "fouls" {
             sourceSet sourceSets.main
-            sourceSet sourceSets.client
         }
     }
 }

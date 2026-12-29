@@ -11,21 +11,17 @@
   "environment": "*",
   "entrypoints": {
     "fabric-datagen": [
-      "ru.dllq.client.foulsDataGenerator"
+      "ru.dllq.client.FoulsDataGenerator"
     ],
     "client": [
-      "ru.dllq.client.foulsClient"
+      "ru.dllq.client.FoulsClient"
     ],
     "main": [
-      "ru.dllq.fouls"
+      "ru.dllq.FoulsMod"
     ]
   },
   "mixins": [
-    "fouls.mixins.json",
-    {
-      "config": "fouls.client.mixins.json",
-      "environment": "client"
-    }
+    "fouls.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",

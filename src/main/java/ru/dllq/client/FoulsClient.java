@@ -2,7 +2,7 @@ package ru.dllq.client;
 
 import net.fabricmc.api.ClientModInitializer;
 
-public class foulsClient implements ClientModInitializer {
+public class FoulsClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
